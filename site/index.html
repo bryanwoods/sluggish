@@ -7,44 +7,131 @@
 <meta name="description" content="Click the gauge in your menu bar. Sluggish names the cause in plain words and gives you one safe fix. Nothing runs until you click.">
 <link rel="canonical" href="https://sluggishapp.com/">
 <link rel="icon" href="icon.png">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/fraunces-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
+<script src="home.js" defer></script>
 </head>
 <body class="home">
-<header class="top"><div class="wrap"><nav><a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30">Sluggish</a><a href="#how">How it works</a><a href="#developers">Developers</a><a href="#free">Free</a><a href="help/">Help</a><a href="about/">About</a><a class="button small" href="download/Sluggish.zip">Download</a></nav></div></header>
+<header class="top"><div class="wrap"><nav><a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30">Sluggish</a><a href="#story">How it works</a><a href="#developers">Developers</a><a href="#free">Free</a><a href="help/">Help</a><a href="about/">About</a><a class="button small" href="download/Sluggish.zip">Download</a></nav></div></header>
 <main>
 
-<section class="wrap hero">
-<img class="icon" src="icon.png" alt="">
+<section class="story" id="story">
+<div class="scene" data-step="0" aria-hidden="true">
+<div class="art">
+<svg viewBox="0 -60 900 560" overflow="visible">
+<defs>
+<radialGradient id="g-shell" cx=".38" cy=".32" r=".75"><stop offset="0" stop-color="#ec9469"/><stop offset=".6" stop-color="#d8673f"/><stop offset="1" stop-color="#b94f33"/></radialGradient>
+<linearGradient id="g-body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dcc2"/><stop offset="1" stop-color="#ebb891"/></linearGradient>
+<linearGradient id="g-trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+</defs>
+<g class="clouds"><g transform="translate(470 -55) scale(.8)"><path class="cloud" d="M0 30a22 22 0 0 1 40-12a28 28 0 0 1 52 6a18 18 0 0 1 6 34H10A16 16 0 0 1 0 30z"/></g><g transform="translate(170 40) scale(.55)"><path class="cloud c2" d="M0 30a22 22 0 0 1 40-12a28 28 0 0 1 52 6a18 18 0 0 1 6 34H10A16 16 0 0 1 0 30z"/></g><g transform="translate(830 130) scale(.42)"><path class="cloud c3" d="M0 30a22 22 0 0 1 40-12a28 28 0 0 1 52 6a18 18 0 0 1 6 34H10A16 16 0 0 1 0 30z"/></g></g>
+<g class="motes"><circle cx="140" cy="300" r="3"/><circle cx="230" cy="180" r="2.2"/><circle cx="560" cy="60" r="2.6"/><circle cx="800" cy="200" r="2"/><circle cx="860" cy="360" r="3"/><circle cx="60" cy="410" r="2.2"/></g>
+<ellipse class="hill" cx="160" cy="500" rx="460" ry="78"/><ellipse class="hill far" cx="860" cy="496" rx="420" ry="66"/>
+<rect class="soil" x="-3000" y="474" width="7000" height="600"/>
+<g class="meadow"><path class="blade" d="M-1160 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#ffffff"><path d="M-1050 476c0-8-2-14 0-22"/><circle cx="-1050.0" cy="448.0" r="4.6"/><circle cx="-1044.3" cy="452.1" r="4.6"/><circle cx="-1046.5" cy="458.9" r="4.6"/><circle cx="-1053.5" cy="458.9" r="4.6"/><circle cx="-1055.7" cy="452.1" r="4.6"/><circle cx="-1050" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="-965" cy="478" rx="7" ry="4"/><path class="blade" d="M-860 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f1c86a"><path d="M-750 476c0-8-2-14 0-22"/><circle cx="-750.0" cy="448.0" r="4.6"/><circle cx="-744.3" cy="452.1" r="4.6"/><circle cx="-746.5" cy="458.9" r="4.6"/><circle cx="-753.5" cy="458.9" r="4.6"/><circle cx="-755.7" cy="452.1" r="4.6"/><circle cx="-750" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="-665" cy="478" rx="7" ry="4"/><path class="blade" d="M-560 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f2a7a0"><path d="M-450 476c0-8-2-14 0-22"/><circle cx="-450.0" cy="448.0" r="4.6"/><circle cx="-444.3" cy="452.1" r="4.6"/><circle cx="-446.5" cy="458.9" r="4.6"/><circle cx="-453.5" cy="458.9" r="4.6"/><circle cx="-455.7" cy="452.1" r="4.6"/><circle cx="-450" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="-365" cy="478" rx="7" ry="4"/><path class="blade" d="M-260 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#ffffff"><path d="M-150 476c0-8-2-14 0-22"/><circle cx="-150.0" cy="448.0" r="4.6"/><circle cx="-144.3" cy="452.1" r="4.6"/><circle cx="-146.5" cy="458.9" r="4.6"/><circle cx="-153.5" cy="458.9" r="4.6"/><circle cx="-155.7" cy="452.1" r="4.6"/><circle cx="-150" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="-65" cy="478" rx="7" ry="4"/><path class="blade" d="M40 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f1c86a"><path d="M150 476c0-8-2-14 0-22"/><circle cx="150.0" cy="448.0" r="4.6"/><circle cx="155.7" cy="452.1" r="4.6"/><circle cx="153.5" cy="458.9" r="4.6"/><circle cx="146.5" cy="458.9" r="4.6"/><circle cx="144.3" cy="452.1" r="4.6"/><circle cx="150" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="235" cy="478" rx="7" ry="4"/><path class="blade" d="M340 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f2a7a0"><path d="M450 476c0-8-2-14 0-22"/><circle cx="450.0" cy="448.0" r="4.6"/><circle cx="455.7" cy="452.1" r="4.6"/><circle cx="453.5" cy="458.9" r="4.6"/><circle cx="446.5" cy="458.9" r="4.6"/><circle cx="444.3" cy="452.1" r="4.6"/><circle cx="450" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="535" cy="478" rx="7" ry="4"/><path class="blade" d="M640 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#ffffff"><path d="M750 476c0-8-2-14 0-22"/><circle cx="750.0" cy="448.0" r="4.6"/><circle cx="755.7" cy="452.1" r="4.6"/><circle cx="753.5" cy="458.9" r="4.6"/><circle cx="746.5" cy="458.9" r="4.6"/><circle cx="744.3" cy="452.1" r="4.6"/><circle cx="750" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="835" cy="478" rx="7" ry="4"/><path class="blade" d="M940 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f1c86a"><path d="M1050 476c0-8-2-14 0-22"/><circle cx="1050.0" cy="448.0" r="4.6"/><circle cx="1055.7" cy="452.1" r="4.6"/><circle cx="1053.5" cy="458.9" r="4.6"/><circle cx="1046.5" cy="458.9" r="4.6"/><circle cx="1044.3" cy="452.1" r="4.6"/><circle cx="1050" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="1135" cy="478" rx="7" ry="4"/><path class="blade" d="M1240 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f2a7a0"><path d="M1350 476c0-8-2-14 0-22"/><circle cx="1350.0" cy="448.0" r="4.6"/><circle cx="1355.7" cy="452.1" r="4.6"/><circle cx="1353.5" cy="458.9" r="4.6"/><circle cx="1346.5" cy="458.9" r="4.6"/><circle cx="1344.3" cy="452.1" r="4.6"/><circle cx="1350" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="1435" cy="478" rx="7" ry="4"/><path class="blade" d="M1540 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#ffffff"><path d="M1650 476c0-8-2-14 0-22"/><circle cx="1650.0" cy="448.0" r="4.6"/><circle cx="1655.7" cy="452.1" r="4.6"/><circle cx="1653.5" cy="458.9" r="4.6"/><circle cx="1646.5" cy="458.9" r="4.6"/><circle cx="1644.3" cy="452.1" r="4.6"/><circle cx="1650" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="1735" cy="478" rx="7" ry="4"/><path class="blade" d="M1840 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f1c86a"><path d="M1950 476c0-8-2-14 0-22"/><circle cx="1950.0" cy="448.0" r="4.6"/><circle cx="1955.7" cy="452.1" r="4.6"/><circle cx="1953.5" cy="458.9" r="4.6"/><circle cx="1946.5" cy="458.9" r="4.6"/><circle cx="1944.3" cy="452.1" r="4.6"/><circle cx="1950" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="2035" cy="478" rx="7" ry="4"/><path class="blade" d="M2140 476c1-12 5-19 10-22m-5 22c0-13-4-20-9-23m19 23c2-9 7-14 12-15"/><g class="flower" style="--c:#f2a7a0"><path d="M2250 476c0-8-2-14 0-22"/><circle cx="2250.0" cy="448.0" r="4.6"/><circle cx="2255.7" cy="452.1" r="4.6"/><circle cx="2253.5" cy="458.9" r="4.6"/><circle cx="2246.5" cy="458.9" r="4.6"/><circle cx="2244.3" cy="452.1" r="4.6"/><circle cx="2250" cy="454" r="3.2" class="heart"/></g><ellipse class="pebble" cx="2335" cy="478" rx="7" ry="4"/></g>
+<g class="speed"><path d="M215 300H90"/><path d="M190 350H40"/><path d="M230 400H120"/></g>
+
+<g class="snail">
+<path class="trail" d="M-400 473H170"/><path class="glint" d="M30 473H170"/>
+<path class="body" d="M140 472Q200 436 300 434L590 434Q630 432 640 380Q650 330 690 330Q735 332 738 385Q740 440 700 466Q690 474 660 474L160 474Q132 474 140 472Z" fill="url(#g-body)"/>
+<g class="stalk l"><path d="M672 342Q664 300 654 268"/><g class="eye"><circle cx="652" cy="262" r="15" fill="#fff"/><circle class="pupil" cx="655" cy="262" r="6.5"/></g></g>
+<g class="stalk r"><path d="M706 340Q714 298 724 266"/><g class="eye"><circle cx="726" cy="260" r="15" fill="#fff"/><circle class="pupil" cx="729" cy="260" r="6.5"/></g></g>
+<path class="mouth" d="M686 398Q700 412 716 398"/>
+<ellipse class="blush" cx="726" cy="392" rx="9" ry="6"/>
+
+<circle class="shell" cx="420" cy="330" r="125" fill="url(#g-shell)"/>
+<path class="shine" d="M330 270a110 110 0 0 1 70-52"/>
+<path class="spiral" d="M480 330A60 60 0 0 1 360 330A75 75 0 0 1 510 330A90 90 0 0 1 330 330A105 105 0 0 1 540 330"/>
+<circle class="dial" cx="420" cy="330" r="56"/>
+<path class="arc green" d="M383.6 351A42 42 0 0 1 393 297.8"/>
+<path class="arc orange" d="M393 297.8A42 42 0 0 1 447 297.8"/>
+<path class="arc red" d="M447 297.8A42 42 0 0 1 456.4 351"/>
+<path class="needle" d="M420 330V294"/>
+<circle class="hub" cx="420" cy="330" r="7"/>
+<g class="pile">
+<rect class="tray" x="332" y="205" width="186" height="11" rx="5"/>
+<g class="crate"><rect x="340" y="140" width="82" height="66" rx="6"/><path d="M354 148v50M368 148v50M382 148v50M396 148v50M410 148v50"/><rect class="tag" x="352" y="164" width="58" height="22" rx="5"/><text x="381" y="180">8 GB</text></g>
+<g class="laptop"><rect class="lid" x="432" y="140" width="78" height="58" rx="6"/><rect class="screen" x="439" y="147" width="64" height="44" rx="3"/><path class="temp" d="M471 155v18"/><circle class="temp-bulb" cx="471" cy="178" r="5"/><rect class="base" x="422" y="197" width="98" height="9" rx="4"/></g>
+<g class="heat"><path d="M452 132c-6-8 6-14 0-22s6-14 0-22"/><path d="M472 128c-6-8 6-14 0-22s6-14 0-22"/><path d="M492 132c-6-8 6-14 0-22s6-14 0-22"/></g>
+<g class="servers"><g class="server"><rect x="346" y="117" width="70" height="22" rx="4"/><circle cx="357" cy="128" r="3.5"/><path d="M368 128h38"/></g><g class="server"><rect x="346" y="94" width="70" height="22" rx="4"/><circle cx="357" cy="105" r="3.5"/><path d="M368 105h38"/></g><text class="note" x="300" y="112">6 days</text></g>
+<g class="tabs">
+<g class="tab" style="--r:-3deg"><rect x="326" y="70" width="124" height="21" rx="6"/><circle cx="339" cy="80.5" r="5" fill="#4b8bf5"/><path d="M350 80.5h56"/></g>
+<g class="tab" style="--r:2deg"><rect x="318" y="47" width="124" height="21" rx="6"/><circle cx="331" cy="57.5" r="5" fill="#ef4444"/><path d="M342 57.5h48"/></g>
+<g class="tab" style="--r:-2deg"><rect x="332" y="24" width="124" height="21" rx="6"/><circle cx="345" cy="34.5" r="5" fill="#f5b400"/><path d="M356 34.5h60"/></g>
+<g class="tab" style="--r:4deg"><rect x="322" y="1" width="124" height="21" rx="6"/><circle cx="335" cy="11.5" r="5" fill="#22a55a"/><path d="M346 11.5h40"/></g>
+<g class="tab" style="--r:-4deg"><rect x="330" y="-22" width="124" height="21" rx="6"/><circle cx="343" cy="-11.5" r="5" fill="#4b8bf5"/><path d="M354 -11.5h52"/></g>
+<g class="tab" style="--r:1deg"><rect x="324" y="-45" width="124" height="21" rx="6"/><circle cx="337" cy="-34.5" r="5" fill="#ef4444"/><path d="M348 -34.5h44"/></g>
+</g>
+</g>
+
+</g>
+</svg>
+<div class="bubble">
+<p data-at="1"><span class="dot warn">!</span><b>Your Mac is short on memory.</b>The biggest cause: Chrome.</p>
+<p data-at="2"><span class="dot warn">!</span><b>Chrome has 12 duplicate tabs.</b><span class="chip">Close 12 duplicates</span></p>
+<p data-at="3"><span class="dot warn">!</span><b>A dev server is still running.</b>Claude Code started it 6 days ago.<span class="chip">Stop it</span></p>
+<p data-at="4"><span class="dot warn">!</span><b>Docker keeps 8 GB.</b>Your containers need only 900 MB.<span class="chip">Quit Docker</span></p>
+<p data-at="5"><span class="dot ok">✓</span><b>Your Mac looks fine.</b>Nothing is slowing it down.</p>
+</div>
+</div>
+</div>
+
+<div class="beats">
+<div class="beat first"><div>
 <h1>Why is your Mac slow?<br><span class="grad">One line tells you.</span></h1>
-<p class="lede">Click the gauge in your menu bar. Sluggish names the cause in plain words and gives you one safe fix. Nothing runs until you click, and it works on older Intel Macs too.</p>
+<p class="lede">Sluggish lives in your menu bar. Click it, and it tells you in one plain sentence what is slowing you down. Then it offers one safe fix.</p>
 <div class="buttons"><a class="button" href="download/Sluggish.zip">Download Sluggish</a><a class="button quiet" href="#free">Free, no catch</a></div>
-<p class="fine">No cleanup. No scare screens. No account. macOS 14 or later, on Apple silicon and Intel.</p>
-<p class="fine">To install, open the zip file, drag Sluggish to Applications, and open it. A gauge appears in your menu bar. Apple notarized the app. If Chrome says “Suspicious download blocked”, open Chrome's download list and choose to download it anyway. Chrome says this about new apps that few people have downloaded.</p>
+<p class="fine">For macOS 14 or later, on Apple silicon and Intel.</p>
+</div></div>
+<div class="beat"><div>
+<p class="kicker grad">One click</p>
+<h2>The reason, in <span class="grad">one sentence.</span></h2>
+<p>No dashboards and no charts. Just the cause, in the words you would use yourself.</p>
+</div></div>
+<div class="beat"><div>
+<p class="kicker grad">One fix</p>
+<h2>Then one <span class="grad">safe</span> fix.</h2>
+<p>Close the duplicate tabs. Quit the app that hogs memory. Open the right page of System Settings. Nothing happens until you click.</p>
+</div></div>
+<div class="beat"><div>
+<p class="kicker grad">For developers</p>
+<h2>It finds what your agents <span class="grad">left behind.</span></h2>
+<p>The dev server from Tuesday. The test browser that Playwright forgot. It even names the Claude Code session that started each one.</p>
+</div></div>
+<div class="beat"><div>
+<p class="kicker grad">The big one</p>
+<h2>And the memory Docker <span class="grad">hoards.</span></h2>
+<p>Docker can sit on 8 GB to run containers that need 900 MB. Sluggish notices, and quits Docker if you ask.</p>
+</div></div>
+<div class="beat"><div>
+<p class="kicker grad">All done</p>
+<h2><span class="grad">Light</span> again.</h2>
+<p>Close the panel and Sluggish goes to sleep. It runs nothing in the background, and nothing leaves your Mac.</p>
+<div class="buttons"><a class="button" href="download/Sluggish.zip">Download Sluggish</a></div>
+</div></div>
+</div>
+</section>
+
+<section class="wrap section real">
+<h2>Up in your menu bar</h2>
+<p class="lede">A small gauge waits next to the clock. Click it the next time your Mac drags.</p>
 <div class="stage">
 <div class="menubar"><span class="menus"><b>Finder</b><span>File</span><span>Edit</span><span>View</span><span>Go</span><span>Window</span><span>Help</span></span><span class="gauge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 12l4.5-4.5"/></svg></span><span>Fri 9:41</span></div>
 <span class="callout c1">The cause, in one line</span><span class="callout c2">One safe fix</span>
 <picture><source srcset="shots/hero-dark.png" media="(prefers-color-scheme: dark)"><img class="panel" src="shots/hero.png" width="400" alt="The Sluggish panel: Your Mac is short on memory. The biggest cause: Chrome. One button closes 12 duplicate tabs."></picture>
 </div>
 <div class="stats">
-<div><b class="grad">0</b><span>wakeups while the panel is closed</span></div>
-<div><b class="grad">~10 ms</b><span>of processor time for each check</span></div>
-<div><b class="grad">&lt; 1 MB</b><span>download, Apple silicon and Intel</span></div>
-</div>
-</section>
-
-<section class="wrap section" id="how">
-<h2>Click. Read. Fix.</h2>
-<p class="lede">No dashboard, no charts, no history. You get the answer and one thing to do.</p>
-<div class="cards">
-<div class="card"><span class="step">1</span><h3>Click the gauge</h3><p>It sits in your menu bar and does nothing until you click it.</p></div>
-<div class="card"><span class="step">2</span><h3>Read one line</h3><p>The top line names the main cause, for example "Your Mac is short on memory. The biggest cause: Chrome."</p></div>
-<div class="card"><span class="step">3</span><h3>Click one button</h3><p>It quits an app, closes duplicate tabs, or opens the correct page of System Settings.</p></div>
+<div><b>0</b><span>wakeups while it sleeps</span></div>
+<div><b>~10 ms</b><span>of processor time for each check</span></div>
+<div><b>&lt; 1 MB</b><span>to download</span></div>
 </div>
 </section>
 
 <section class="wrap section">
-<h2>What it finds</h2>
-<p class="lede">The causes that slow down most Macs, in the words you would use.</p>
+<h2>The usual <span class="grad">suspects</span></h2>
+<p class="lede">Most slow Macs come down to a few familiar causes. Sluggish knows each one by name.</p>
 <div class="cards five">
 <div class="card"><svg viewBox="0 0 24 24"><path d="M10 14.5V5a2 2 0 1 1 4 0v9.5a4 4 0 1 1-4 0Z"/></svg><h3>Your Mac is too hot</h3><p>macOS slows the processor to protect the hardware. Sluggish tells you why, and what to do.</p><a class="more" href="help/mac-too-hot/">How to fix it →</a></div>
 <div class="card"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M8 5v4"/></svg><h3>A browser uses too much memory</h3><p>It counts duplicate tabs and piles of tabs from one site, and it can close the duplicates.</p><a class="more" href="help/chrome-using-too-much-memory/">How to fix it →</a></div>
@@ -52,26 +139,26 @@
 <div class="card"><svg viewBox="0 0 24 24"><path d="M12 3v8M6.3 7.3a8 8 0 1 0 11.4 0"/></svg><h3>Too many apps start by themselves</h3><p>It names them, shows their memory, and opens Login Items.</p><a class="more" href="help/mac-slow-startup-login-items/">How to fix it →</a></div>
 <div class="card"><svg viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.6 1.5A3.5 3.5 0 0 1 17.5 18Z"/></svg><h3>Photos, iCloud or Spotlight is busy</h3><p>This is normal, and Sluggish tells you that it stops by itself.</p><a class="more" href="help/photos-icloud-spotlight-busy/">Why it happens →</a></div>
 </div>
-<figure><picture><source srcset="shots/details-dark.png" media="(prefers-color-scheme: dark)"><img src="shots/details.png" width="400" alt="A Sluggish card with its details open"></picture><figcaption>Each card says what, why, and one fix.</figcaption></figure>
+<figure><picture><source srcset="shots/details-dark.png" media="(prefers-color-scheme: dark)"><img src="shots/details.png" width="400" alt="A Sluggish card with its details open"></picture><figcaption>Open any card to see what is wrong, why, and one fix.</figcaption></figure>
 </section>
 
 <section class="wrap section">
-<h2>What Sluggish never does</h2>
-<p class="lede">A tool for a slow Mac must not slow the Mac, and it must not scare you.</p>
+<h2>Good <span class="grad">manners</span></h2>
+<p class="lede">A tool for a slow Mac should never slow it down, and it should never scare you.</p>
 <ul class="nevers">
-<li>It never deletes files.</li>
-<li>It never runs in the background. With the panel closed, it checks nothing.</li>
-<li>It never quits an app unless you click. Quit asks the app to save your work, the same as Cmd-Q.</li>
-<li>It never tells you that your Mac is infected.</li>
-<li>It never needs an account or a sign-in.</li>
-<li>It never asks for permissions at install. It asks to read your browser tabs only when you click "See my open tabs".</li>
+<li>Never deletes a file.</li>
+<li>Never runs in the background. With the panel closed, it checks nothing.</li>
+<li>Never quits an app without your click. Quit asks the app to save first, just like Cmd-Q.</li>
+<li>Never says that your Mac is infected.</li>
+<li>Never asks you to sign in.</li>
+<li>Never asks for permissions up front. It asks to read your tabs only when you click "See my open tabs".</li>
 </ul>
 </section>
 
 <section class="wrap section">
 <div class="local">
 <h2>Nothing leaves your Mac</h2>
-<p class="lede">Sluggish makes no network connections of its own. Watch it with LuLu or Little Snitch: it opens none.</p>
+<p class="lede">Sluggish makes no network connections of its own. Watch it with LuLu or Little Snitch, and you will see none.</p>
 <ul class="chips"><li>No telemetry</li><li>No analytics</li><li>No crash reporter</li><li>No account</li><li>No update checks</li><li>AI line made on your Mac</li></ul>
 <p class="fine">One exception, and you choose it: a developer setting asks the GitHub command-line tool for pull request titles, with your own login. It stays off until you turn it on.</p>
 </div>
@@ -81,7 +168,7 @@
 <div class="dev">
 <div>
 <p class="kicker grad">For developers</p>
-<h2>See what your AI coding agents left running, and which session started it.</h2>
+<h2>See what your coding agents left running, and which session started it.</h2>
 <p>Sluggish shows a developer card only when the cause exists. It finds:</p>
 <ul>
 <li>the Docker VM, and how much memory your containers really need</li>
@@ -98,9 +185,10 @@
 </section>
 
 <section class="wrap section" id="free">
-<h2>Free. No catch.</h2>
+<h2>Free. <span class="grad">No catch.</span></h2>
 <p class="lede">I built Sluggish for my own Mac. Now it is yours too.</p>
 <div class="price">
+<svg class="mini" viewBox="0 0 160 90" aria-hidden="true"><path class="m-body" d="M10 84Q30 70 60 69L112 69Q124 68 127 52Q130 36 142 36Q156 37 157 54Q158 74 146 82Q142 86 132 86L16 86Q6 86 10 84Z"/><path class="m-stalk" d="M138 40Q135 26 131 17M148 39Q151 25 155 16"/><circle class="m-eye" cx="130" cy="15" r="5"/><circle class="m-eye" cx="156" cy="14" r="5"/><path class="m-smile" d="M138 60Q144 65 150 60"/><circle class="m-shell" cx="72" cy="45" r="32"/><path class="m-spiral" d="M80 45A8 8 0 0 1 64 45A12 12 0 0 1 88 45A16 16 0 0 1 56 45A20 20 0 0 1 96 45"/></svg>
 <b class="grad">Free</b>
 <ul class="checks">
 <li>Every feature, on every Mac you have</li>
@@ -109,6 +197,7 @@
 <li>Share it with anyone</li>
 </ul>
 <a class="button" href="download/Sluggish.zip">Download Sluggish</a>
+<p class="fine">To install, open the zip file, drag Sluggish to Applications, and open it. A gauge appears in your menu bar. Apple notarized the app. If Chrome says “Suspicious download blocked”, open Chrome's download list and choose to download it anyway. Chrome says this about new apps that few people have downloaded.</p>
 <p class="fine">Found a cause that Sluggish missed? <a href="mailto:bryanwoods4e@gmail.com?subject=Sluggish">Tell me</a>.</p>
 </div>
 </section>
@@ -122,9 +211,9 @@
 <details><summary>Does Sluggish use AI?</summary><p>Only for one line, and only on your Mac. When Sluggish finds a process that it does not recognize, Apple's on-device model writes one line about what the process does, marked as a guess. This needs macOS 26 with Apple Intelligence on, and it runs only when you open that card's details. Nothing leaves your Mac. Every other word in the panel comes from fixed rules, not from a model.</p></details>
 <details><summary>Why is it free?</summary><p>I made Sluggish to answer my own question: why is my Mac slow right now? It works, so I want other people to use it. There is nothing to buy.</p></details>
 <details><summary>Why does it ask to control Safari or Chrome?</summary><p>macOS calls the permission to read tab addresses "control". Sluggish uses it to find duplicate tabs, and it closes tabs only when you click a button. Every other card works without this permission.</p></details>
-<details><summary>What if Sluggish says that my Mac looks fine?</summary><p>Then it found no cause at that moment. Open it again at the next slow moment. If your Mac is still slow, write to us. Each report helps Sluggish find more causes.</p></details>
+<details><summary>What if Sluggish says that my Mac looks fine?</summary><p>Then it found no cause at that moment. Open it again at the next slow moment. If your Mac is still slow, write to me. Each report helps Sluggish find more causes.</p></details>
 <details><summary>Does it work on Intel Macs?</summary><p>Yes. It is one app for Apple silicon and Intel Macs with macOS 14 or later.</p></details>
-<details><summary>Can my company use Sluggish?</summary><p>Yes, for free. If your IT team gets many "my Mac is slow" tickets, <a href="mailto:bryanwoods4e@gmail.com?subject=Sluggish%20for%20a%20team">email us</a>. Tell us how many Macs you have and how you install apps, for example with Jamf or Kandji. Sluggish can already copy a short report that an employee can paste into a ticket.</p></details>
+<details><summary>Can my company use Sluggish?</summary><p>Yes, for free. If your IT team gets many "my Mac is slow" tickets, <a href="mailto:bryanwoods4e@gmail.com?subject=Sluggish%20for%20a%20team">email me</a>. Tell me how many Macs you have and how you install apps, for example with Jamf or Kandji. Sluggish can already copy a short report that an employee can paste into a ticket.</p></details>
 </div>
 </section>
 </main>
