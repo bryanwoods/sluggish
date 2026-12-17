@@ -1,8 +1,0 @@
-name = "sluggish-license"
-main = "worker.js"
-compatibility_date = "2026-10-01"
-routes = [{ pattern = "license.sluggishapp.com", custom_domain = true }]
-
-[vars]
-PADDLE_API = "https://api.paddle.com"
-PRICE_ID = "pri_01m6pkx5q0qkxt8fmct69nkae5"

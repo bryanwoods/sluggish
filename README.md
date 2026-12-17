@@ -5,7 +5,7 @@
 <p align="center">A macOS menu bar app that tells you why your Mac is slow.<br>
 One line names the cause. One button gives you a safe fix.</p>
 
-<p align="center"><a href="https://sluggishapp.com">sluggishapp.com</a> · <a href="https://sluggishapp.com/download/Sluggish.zip">Download the free trial</a> · $12, one time</p>
+<p align="center"><a href="https://sluggishapp.com">sluggishapp.com</a> · <a href="https://sluggishapp.com/download/Sluggish.zip">Download</a> · Free</p>
 
 <p align="center"><picture>
 <source srcset="site/shots/hero-dark.png" media="(prefers-color-scheme: dark)">
@@ -71,8 +71,6 @@ Sluggish is about 2,200 lines of Swift and one small Cloudflare Worker. It has n
 | [`Sources/Sluggish/Context.swift`](Sources/Sluggish/Context.swift) | The git repo, branch and pull request title of a dev server. |
 | [`Sources/Sluggish/Tabs.swift`](Sources/Sluggish/Tabs.swift) | Reads and closes browser tabs with AppleScript. |
 | [`Sources/Sluggish/AI.swift`](Sources/Sluggish/AI.swift) | The one-line guess from Apple's on-device model. |
-| [`Sources/Sluggish/License.swift`](Sources/Sluggish/License.swift) | The free trial and the offline license check. |
-| [`server/`](server/) | A Cloudflare Worker that changes a Paddle purchase into a license key. |
 | [`site/`](site/) | The website at sluggishapp.com. |
 
 A tool for a slow Mac must not make the Mac slower. These decisions keep the app small:
@@ -81,7 +79,6 @@ A tool for a slow Mac must not make the Mac slower. These decisions keep the app
 - Tab reads run in `/usr/bin/osascript`, not in the app. The AppleScript engine costs about 15 MB for the life of the app.
 - A check reads the path and the arguments of a process only one time for each process.
 - The app links FoundationModels weakly. The same binary starts on macOS 14 and 15, without the AI line.
-- A license key is a payload with an Ed25519 signature. The app checks the signature on the Mac with the public key. The private key is not in this repo.
 
 ## Build and run
 
@@ -107,6 +104,6 @@ The binary also has commands for the terminal:
 
 ## License
 
-The source code is public so that you can see what the app does. It is not open source. Copyright © 2026 Bryan Woods. All rights reserved.
+Sluggish is open source under the [MIT License](LICENSE).
 
-The app gives you 10 free checks. A license costs $12, one time, for all your Macs. Buy it at [sluggishapp.com](https://sluggishapp.com).
+The app is free. Download it at [sluggishapp.com](https://sluggishapp.com).
